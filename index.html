@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Космос рядом — портал об астрономии</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">COSMOS<span>LAB</span></a>
+
+      <input type="checkbox" id="burger" class="burger-check">
+      <label for="burger" class="burger-btn" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav" aria-label="Навигация">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link active">Главная</a></li>
+          <li class="has-sub">
+            <a href="#planets" class="nav-link">Планеты</a>
+            <ul class="submenu">
+              <li><a href="#planets">Марс</a></li>
+              <li><a href="#planets">Сатурн</a></li>
+              <li><a href="#planets">Юпитер</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="#missions" class="nav-link">Космические миссии</a>
+            <ul class="submenu">
+              <li><a href="#missions">Телескоп «Уэбб»</a></li>
+              <li><a href="#missions">Программа «Артемида»</a></li>
+              <li><a href="#missions">Зонд «Вояджер»</a></li>
+            </ul>
+          </li>
+          <li><a href="#news" class="nav-link">Новости астрономии</a></li>
+          <li><a href="#feedback" class="nav-link">Обратная связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-box">
+        <h1 class="hero-title">Научно-популярный портал о космосе</h1>
+        <p class="hero-desc">Исследования планет Солнечной системы, хроника космических экспедиций и свежие открытия астрономии.</p>
+        <a href="#planets" class="btn">Изучить разделы</a>
+      </div>
+    </section>
+
+    <section id="planets" class="section">
+      <div class="container">
+        <h2 class="section-title">Планеты</h2>
+        <div class="grid-3">
+          <article class="card">
+            <img src="img/mars.jpg" alt="Поверхность планеты Марс">
+            <div class="card-body">
+              <h3>Марс</h3>
+              <p>Четвёртая планета от Солнца с разрежённой атмосферой и следами древних рек.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/saturn.jpg" alt="Планета Сатурн с кольцами">
+            <div class="card-body">
+              <h3>Сатурн</h3>
+              <p>Газовый гигант, окружённый масштабной системой колец из льда и космической пыли.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/jupiter.jpg" alt="Атмосфера планеты Юпитер">
+            <div class="card-body">
+              <h3>Юпитер</h3>
+              <p>Крупнейшая планета Солнечной системы, защищающая внутренние миры от комет.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="missions" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Космические миссии</h2>
+        <div class="missions">
+          <article class="mission-item">
+            <img src="img/webb.jpg" alt="Орбитальный телескоп Джеймс Уэбб">
+            <div>
+              <h3>Телескоп «Джеймс Уэбб»</h3>
+              <p>Крупнейшая инфракрасная обсерватория, изучающая первые галактики и атмосферы экзопланет.</p>
+            </div>
+          </article>
+          <article class="mission-item reverse">
+            <img src="img/artemis.jpg" alt="Запуск лунной ракеты Артемида">
+            <div>
+              <h3>Программа «Артемида»</h3>
+              <p>Международная экспедиция по возвращению человека на Луну и созданию окололунной станции.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="container">
+        <h2 class="section-title">Новости астрономии</h2>
+        <div class="grid-3">
+          <article class="news-card">
+            <span class="date">15 ноября 2026</span>
+            <h3>Водяной пар на экзопланете</h3>
+            <p>Спектрограф подтвердил наличие молекул воды в атмосфере суперземли в 120 световых годах от нас.</p>
+          </article>
+          <article class="news-card">
+            <span class="date">29 ноября 2026</span>
+            <h3>Максимум потока Геминиды</h3>
+            <p>В середине декабря ожидается до 150 метеоров в час при ясном ночном небе.</p>
+          </article>
+          <article class="news-card">
+            <span class="date">06 декабря 2026</span>
+            <h3>Снимки солнечной короны</h3>
+            <p>Зонд передал детализированную карту магнитных линий Солнца для прогноза магнитных бурь.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="feedback" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Обратная связь</h2>
+        <form action="#" method="post" class="form">
+          <label for="name">Имя *</label>
+          <input type="text" id="name" name="name" placeholder="Ева" required>
+
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="eva@example.ru" required>
+
+          <label for="phone">Телефон *</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" pattern="\+7\s?\(?\d{3}\)?\s?\d{3}-?\d{2}-?\d{2}" required>
+
+          <label for="topic">Тема обращения</label>
+          <select id="topic" name="topic">
+            <option value="question">Вопрос астроному</option>
+            <option value="idea">Предложить статью</option>
+            <option value="other">Другое</option>
+          </select>
+
+          <label for="msg">Сообщение</label>
+          <textarea id="msg" name="message" rows="4" placeholder="Ваш текст..."></textarea>
+
+          <div class="check-row">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Согласен на обработку персональных данных *</label>
+          </div>
+
+          <div class="form-btns">
+            <button type="submit" class="btn">Отправить</button>
+            <button type="reset" class="btn btn-outline">Очистить</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo">COSMOS<span>LAB</span></a>
+        <p>Адрес: г. Барнаул, ул. Космическая, д. 42</p>
+        <p>Телефон: <a href="tel:+73852000000">+7 (3852) 00-00-00</a></p>
+        <p>E-mail: <a href="mailto:info@cosmoslab.ru">info@cosmoslab.ru</a></p>
+      </div>
+      <div>
+        <h3>Навигация</h3>
+        <ul class="footer-nav">
+          <li><a href="#planets">Планеты</a></li>
+          <li><a href="#missions">Космические миссии</a></li>
+          <li><a href="#news">Новости астрономии</a></li>
+          <li><a href="#feedback">Обратная связь</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Толмачева Е. Д.</p>
+  </footer>
+
+</body>
+</html>
