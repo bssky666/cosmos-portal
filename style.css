@@ -11,6 +11,10 @@
 /* Базовые стили */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
+section, article {
+  scroll-margin-top: 85px;
+}
+
 body {
   font-family: 'Inter', sans-serif;
   font-size: 16px;

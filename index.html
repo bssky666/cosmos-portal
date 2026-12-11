@@ -6,10 +6,11 @@
   <title>Космос рядом — портал об астрономии</title>
   <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
 </head>
 <body id="top">
 
-  <header class="header">
+    <header class="header">
     <div class="container header-inner">
       <a href="#top" class="logo">COSMOS<span>LAB</span></a>
 
@@ -24,17 +25,17 @@
           <li class="has-sub">
             <a href="#planets" class="nav-link">Планеты</a>
             <ul class="submenu">
-              <li><a href="#planets">Марс</a></li>
-              <li><a href="#planets">Сатурн</a></li>
-              <li><a href="#planets">Юпитер</a></li>
+              <li><a href="#mars">Марс</a></li>
+              <li><a href="#saturn">Сатурн</a></li>
+              <li><a href="#jupiter">Юпитер</a></li>
             </ul>
           </li>
           <li class="has-sub">
             <a href="#missions" class="nav-link">Космические миссии</a>
             <ul class="submenu">
-              <li><a href="#missions">Телескоп «Уэбб»</a></li>
-              <li><a href="#missions">Программа «Артемида»</a></li>
-              <li><a href="#missions">Зонд «Вояджер»</a></li>
+              <li><a href="#webb">Телескоп «Уэбб»</a></li>
+              <li><a href="#artemis">Программа «Артемида»</a></li>
+              <li><a href="#voyager">Зонд «Вояджер»</a></li>
             </ul>
           </li>
           <li><a href="#news" class="nav-link">Новости астрономии</a></li>
@@ -43,6 +44,7 @@
       </nav>
     </div>
   </header>
+
 
   <main>
     <section class="hero">
@@ -53,25 +55,25 @@
       </div>
     </section>
 
-    <section id="planets" class="section">
+        <section id="planets" class="section">
       <div class="container">
         <h2 class="section-title">Планеты</h2>
         <div class="grid-3">
-          <article class="card">
+          <article id="mars" class="card">
             <img src="img/mars.jpg" alt="Поверхность планеты Марс">
             <div class="card-body">
               <h3>Марс</h3>
               <p>Четвёртая планета от Солнца с разрежённой атмосферой и следами древних рек.</p>
             </div>
           </article>
-          <article class="card">
+          <article id="saturn" class="card">
             <img src="img/saturn.jpg" alt="Планета Сатурн с кольцами">
             <div class="card-body">
               <h3>Сатурн</h3>
               <p>Газовый гигант, окружённый масштабной системой колец из льда и космической пыли.</p>
             </div>
           </article>
-          <article class="card">
+          <article id="jupiter" class="card">
             <img src="img/jupiter.jpg" alt="Атмосфера планеты Юпитер">
             <div class="card-body">
               <h3>Юпитер</h3>
@@ -86,18 +88,25 @@
       <div class="container">
         <h2 class="section-title">Космические миссии</h2>
         <div class="missions">
-          <article class="mission-item">
+          <article id="webb" class="mission-item">
             <img src="img/webb.jpg" alt="Орбитальный телескоп Джеймс Уэбб">
             <div>
               <h3>Телескоп «Джеймс Уэбб»</h3>
               <p>Крупнейшая инфракрасная обсерватория, изучающая первые галактики и атмосферы экзопланет.</p>
             </div>
           </article>
-          <article class="mission-item reverse">
+          <article id="artemis" class="mission-item reverse">
             <img src="img/artemis.jpg" alt="Запуск лунной ракеты Артемида">
             <div>
               <h3>Программа «Артемида»</h3>
               <p>Международная экспедиция по возвращению человека на Луну и созданию окололунной станции.</p>
+            </div>
+          </article>
+          <article id="voyager" class="mission-item">
+            <img src="img/voyager.jpg" alt="Космический аппарат Вояджер в глубоком космосе">
+            <div>
+              <h3>Зонд «Вояджер-1»</h3>
+              <p>Самый удалённый от Земли рукотворный объект, вышедший за пределы гелиосферы в межзвёздное пространство.</p>
             </div>
           </article>
         </div>
